@@ -1,6 +1,6 @@
 cask "dockyard" do
-  version "0.1.2"
-  sha256 "de72ea529eeb982aeb07adf09a6958de1643c40e7f7045ae4047630b43ed6fb7"
+  version "0.1.3"
+  sha256 "5b12ffb36d068ccdcb5566d0d0c378b80cf728e5eeb47248c79a7435634b570e"
 
   url "https://github.com/alexandernygard/dockyard/releases/download/v#{version}/Dockyard.zip"
   name "Dockyard"
