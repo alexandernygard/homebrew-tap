@@ -1,6 +1,6 @@
 cask "emoji" do
-  version "1.0.0"
-  sha256 "b59dd6c535cdd9f88175dfc9783ffc8759b7014d09fc375c5813ca16951306f4"
+  version "1.0.1"
+  sha256 "c85218cc70c23d8175b77f888e37ccacfff9d05785a63fe18a45529ee7e17a61"
 
   url "https://github.com/alexandernygard/emoji/releases/download/v#{version}/Emoji.zip"
   name "Emoji"
