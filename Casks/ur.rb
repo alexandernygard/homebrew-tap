@@ -1,6 +1,6 @@
 cask "ur" do
-  version "2.0.1"
-  sha256 "1fd624ffed5e51b8b9ad427d57cd2452a9c16b88c6743c30644c802845f49106"
+  version "2.0.2"
+  sha256 "c323b21bbeae96700fc8281b7ea91a312f1420395634d8158d7142790443c565"
 
   url "https://github.com/alexandernygard/ur/releases/download/v#{version}/Ur.zip"
   name "Ur"
