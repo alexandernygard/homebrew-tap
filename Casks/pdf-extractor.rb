@@ -1,6 +1,6 @@
 cask "pdf-extractor" do
-  version "0.1.0"
-  sha256 "74795fb8f7b356a0fbc9b7633d371caa8403727077bbe89afddc097b5ac31cdc"
+  version "0.1.1"
+  sha256 "7af907f9b14b5a996f382146267d735b616381044896099f53591cb62f7497bd"
 
   url "https://github.com/alexandernygard/pdf-extractor/releases/download/v#{version}/PDF-Extractor.zip"
   name "PDF Extractor"

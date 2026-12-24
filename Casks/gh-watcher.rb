@@ -1,6 +1,6 @@
 cask "gh-watcher" do
-  version "2.0.2"
-  sha256 "4231a29406be7333ccff40681421497e5fd76dd0285ae1fec32afd69f91ade2d"
+  version "2.0.3"
+  sha256 "f958f39a65763447e148bb09910e10c1a1075d4e09ef2a46914862ab33f901fb"
 
   url "https://github.com/alexandernygard/gh-watcher/releases/download/v#{version}/GH-Watcher.zip"
   name "GH Watcher"
