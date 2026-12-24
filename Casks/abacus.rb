@@ -1,6 +1,6 @@
 cask "abacus" do
-  version "0.1.5"
-  sha256 "903800954de4f734c919439234c2cd4c6ce68678664b6a128007e140b0ed718f"
+  version "0.1.6"
+  sha256 "7ae3abb9897a3e974790e0622c8877b81856bad9cf7dbd5bec4d8f4aa0c34325"
 
   url "https://github.com/alexandernygard/abacus/releases/download/v#{version}/Abacus.zip"
   name "Abacus"
